@@ -1,0 +1,6 @@
+{
+  "name": "Legal Metrology AI Compliance Engine",
+  "description": "AI-powered Legal Metrology Act & Packaged Commodities Rules 2011 verification system with physical label CV font-height analyzer, e-commerce digital auditor, eMaap Rule 27 validation, and auto Rule 32 notice generator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
