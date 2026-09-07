@@ -82,8 +82,7 @@ function calculatePdpRequirement(widthCm: number, heightCm: number, packagingTyp
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
-
+  const PORT = Number(process.env.PORT) || 3000;
   app.use(express.json({ limit: '35mb' }));
 
   // API 1: Health & System Status
@@ -777,3 +776,4 @@ Return ONLY a JSON response matching:
 }
 
 startServer();
+    
