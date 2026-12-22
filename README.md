@@ -32,7 +32,7 @@ Manual inspection of packaged commodity labels can be:
 - Difficult to maintain when regulatory requirements change
 - Dependent on manual documentation and reporting
 
-Our solution automates the repetitive parts of label inspection and provides structured, evidence-based results.
+Our Solution automates the repetitive parts of label inspection and provides structured, evidence-based results.
 
 ---
 
