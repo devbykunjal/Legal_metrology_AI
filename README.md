@@ -50,7 +50,7 @@ AI and OCR extract important declarations such as:
 
 - Maximum Retail Price (MRP)
 - Net quantity
-- Manufacturer / packer details
+- Manufacturer / Packer details
 - Date-related information
 - Consumer care information
 - Other applicable declarations
