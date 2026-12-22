@@ -7,6 +7,7 @@
 **Smart India Hackathon 2026 | SIH26034**
 
 **Team ID: SIH277 | Team BitByBit**
+**Team members: Jiya Dasoar | Manvi Sharama | Dhara Mehta | Aditi Singh | Sanjhi Jain | Kunjal Saharan **
 
 </div>
 
