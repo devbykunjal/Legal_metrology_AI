@@ -15,7 +15,7 @@
 DEPLOYED LINK OF PROTOTYPE: https://legalmetrologyai-production.up.railway.app/
 ## 📌 Overview
 
-The **Legal Metrology AI Compliance System** is an AI-powered solution designed to assist in checking packaged commodity labels against applicable requirements under the **Legal Metrology (Packaged Commodities) Rules, 2011**.
+The **Legal Metrology AI Compliance System** is an AI-Powered solution designed to assist in checking packaged commodity labels against applicable requirements under the **Legal Metrology (Packaged Commodities) Rules, 2011**.
 
 The system combines **AI, OCR, Computer Vision and a Rule-Based Compliance Engine** to extract important information from product labels, validate the information against applicable requirements, and highlight potential compliance issues with supporting evidence.
 
